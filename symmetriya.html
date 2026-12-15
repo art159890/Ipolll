@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Симметрия — книги и мелодии</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<canvas id="фон" class="фон"></canvas>
+
+<!-- Интро -->
+<div id="интро" class="сцена">
+  <p class="подводка">проект по музыке и математике</p>
+  <h1 class="титул">Симметрия</h1>
+  <p class="подпись">шесть книг, восемнадцать заданий и тест</p>
+  <button id="открытьПолку" class="кнопка">Открыть полку</button>
+</div>
+
+<!-- Сайт -->
+<div id="сайт" class="скрыто">
+  <nav class="меню">
+    <button id="кПолке" class="кнопка-меню активная">Полка</button>
+    <button id="кТесту" class="кнопка-меню">Тест</button>
+    <span class="счётчик-заданий" id="счётчик">Решено: 0 из 18</span>
+  </nav>
+
+  <main class="контент">
+
+    <!-- Полка -->
+    <section id="полка" class="раздел виден">
+      <h2>Книжная полка</h2>
+      <p>Открывай книги по порядку — в каждой текст, мелодии и задания.</p>
+      <div class="полка-книг" id="полка-книг"></div>
+    </section>
+
+    <!-- Открытая книга -->
+    <section id="книга" class="раздел скрыто">
+      <button id="назад" class="кнопка-сайт">← Назад к полке</button>
+      <h2 id="книга-название"></h2>
+      <div id="книга-текст"></div>
+      <div id="книга-мелодии" class="мелодии-блок скрыто">
+        <h4>Послушай мелодию</h4>
+        <div id="мелодии-кнопки"></div>
+      </div>
+      <div id="книга-задания"></div>
+    </section>
+
+    <!-- Тест -->
+    <section id="тест" class="раздел скрыто">
+      <h2>Тест: 12 вопросов</h2>
+      <p>Финальная проверка по всем шести книгам. После каждого ответа появится объяснение.</p>
+      <div id="тест-карточка">
+        <p class="тест-прогресс" id="тест-прогресс"></p>
+        <p class="тест-вопрос" id="тест-вопрос"></p>
+        <div class="тест-варианты" id="тест-варианты"></div>
+        <p class="тест-объяснение" id="тест-объяснение"></p>
+        <p><button class="кнопка-сайт скрыто" id="тест-далее" type="button">Следующий вопрос →</button></p>
+      </div>
+      <div id="тест-итог" class="скрыто">
+        <p class="итог-надпись">Твой результат</p>
+        <p class="оценка" id="итог-оценка"></p>
+        <p id="итог-слово" class="текст-итога"></p>
+        <p><button class="кнопка-сайт" id="тест-снова" type="button">Пройти снова</button></p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="звёзды.js"></script>
+<script src="symmetriya.js"></script>
+</body>
+</html>
